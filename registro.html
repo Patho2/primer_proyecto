@@ -1,0 +1,102 @@
+<!-- registro.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registro</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="form-container sign-up">
+        <form>
+
+            <h1>Crear cuenta</h1>
+
+            <div class="form-floating mb-3">
+                <input type="text" class="form-control" placeholder="Nombre">
+                <label>Nombre</label>
+            </div>
+
+            <div class="form-floating mb-3">
+                <input type="email" class="form-control" placeholder="Correo">
+                <label>Correo</label>
+            </div>
+
+            <div class="form-floating mb-3">
+                <input type="password" class="form-control" placeholder="Contraseña">
+                <label>Contraseña</label>
+            </div>
+
+            <select class="form-select">
+                <option selected>Que tipos de juego te gustan?</option>
+                <option>Terror</option>
+                <option>Aventura</option>
+                <option>Deportes</option>
+            </select>
+
+            <button class="bt" type="button" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                Registrarse
+            </button>
+
+            <a href="#">O usa tu correo</a>
+
+            <div class="social-icons">
+                <a href="#" class="ima img1"></a>
+                <a href="#" class="ima img2"></a>
+                <a href="#" class="ima img3"></a>
+                <a href="#" class="ima img4"></a>
+            </div>
+
+        </form>
+    </div>
+
+    <div class="toggle-container">
+        <div class="toggle">
+
+            <div class="toggle-panel toggle-left">
+                <h1>HOLA AMIGO ESTE ES TU LUGAR</h1>
+                <p>Este lugar será tu forma de distraerte</p>
+
+                <a href="login.html" class="hidden-btn">Iniciar sesión</a>
+
+                <p>O</p>
+
+                <a href="Index.html" class="ini">Ir a Inicio</a>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+<div class="modal fade" id="exampleModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h1 class="modal-title fs-3">REGISTRO COMPLETADO</h1>
+        <p class="corret">Te has registrado correctamente. Ahora puedes iniciar sesión.</p>
+
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary btt" data-bs-dismiss="modal">
+            Close
+        </button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

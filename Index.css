@@ -1,0 +1,208 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+ background: linear-gradient(to right, #ffdde1, #ee9ca7);}
+
+
+.btn{
+    background: #ff76f193;
+    color: #fff;
+    font-size: 14px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    border: solid 3px white;
+    transition: 0.4s;
+    text-decoration: none;
+}
+
+.btn a{
+    color: #000000;
+    text-decoration: none;
+}
+
+.btn:hover{
+    transform: translateY(-6px);
+    background-color: white;
+    border: solid 3px #ff76f193;
+}
+
+.fondo{
+    background-image:url("img/cerezo.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    height:40vh;
+    width: 100%;
+    display:flex;
+    margin: auto;
+    align-items:center;
+    justify-content:center;}
+
+    .bien{
+    color:#fff;
+    font-size:50px;
+    backdrop-filter: blur(20px);
+    }
+.carr{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+    margin-bottom: 15px;
+    color: white;
+}
+
+.navbar-toggler:focus{
+    box-shadow: none;
+}
+
+.offcanvas{
+    background: linear-gradient(to bottom, #ffdbe6, #f5a9b8);
+    border-left: 2px solid rgba(255,255,255,0.4);
+    backdrop-filter: blur(10px);
+}
+
+.offcanvas-title{
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: bold;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+}
+
+.btn-close{
+    filter: invert(1);
+}
+
+.nav-link{
+    color: white !important;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.nav-link:hover{
+    background: rgba(255,255,255,0.25);
+    transform: scale(1.05);
+    padding-left: 18px;
+}
+
+.nav-link.active{
+    background: rgba(255,255,255,0.35);
+}
+
+.offcanvas-header{
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+}
+
+.offcanvas-body{
+    padding-top: 20px;
+}
+
+#carouselExampleIndicators {
+  max-width: 60%;
+  margin: 0 auto;
+}
+
+#carouselExampleIndicators .carousel-item img {
+  max-height: 550px;
+  object-fit: contain;
+  width: 100%;
+}
+
+#contenedor{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   height: 100vh;
+   padding: 30px;
+   gap: 50px;
+}
+
+.left{
+   float: left;
+    margin: 10px;
+    margin-left:50px ;
+    width: 300px;
+    height: 200px;
+    border-radius: 5px;
+    background-image: url(img/castollo.jpg);
+     background-size: cover;
+    background-repeat: no-repeat;
+    align-items: center;
+}
+
+
+.tex{
+    color: #000000;
+    font-size: 20px;
+    text-align: right;
+    margin-top: 20px;
+    margin-right: 60px;
+    margin-left: 400px;
+    justify-content: center;
+}
+
+
+.carru{
+    margin-top: 50px;
+    margin-bottom: 80px;
+}
+
+.texto{
+   display: flex;
+   float: right;
+   text-align: center;
+   justify-content: center;
+   max-width: 500px;
+   order: 2;
+   font-size: 17px;
+   box-shadow: #ffffff 10px 10px 20px;
+}
+
+
+
+.cards{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   max-height: 700px;
+   order: 1;
+   max-width: 400px;
+}
+
+.card{
+  overflow: hidden;
+  transition: width 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  width: 20%;
+  max-width: 600px;
+  border: none;
+  border-radius: 5px;
+}
+
+.card:hover{
+  width: 100%;
+  transition: all 2s;
+}
+
+.card img{
+  width: 300px;
+  height: 400px;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.card:hover img{
+  transition: all 2s;
+  transform:scale(1.10)
+}
